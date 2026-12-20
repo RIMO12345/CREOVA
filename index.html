@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CREOVA - Create anything. Make it yours.">
+<title>CREOVA | Creative Marketplace</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, "Noto Sans JP", sans-serif;
+  background: #fafafa;
+  color: #20202a;
+}
+
+header {
+  height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #444;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 480px;
+  padding: 100px 8%;
+  background: linear-gradient(120deg, #f0edff, #fff 60%, #e8f0ff);
+}
+
+.hero small {
+  letter-spacing: 4px;
+  color: #7162c8;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.12;
+  margin: 25px 0;
+  letter-spacing: -3px;
+}
+
+.hero p {
+  color: #777;
+  line-height: 2;
+  max-width: 500px;
+}
+
+.main-button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 16px 32px;
+  background: #252238;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+section {
+  padding: 75px 7%;
+}
+
+.section-label {
+  color: #8272ce;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.section-title {
+  font-size: 30px;
+  margin: 12px 0 30px;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 14px;
+}
+
+.category {
+  background: white;
+  border: 1px solid #eee;
+  padding: 24px 12px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.category span {
+  display: block;
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 22px;
+}
+
+.product {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 9px;
+  overflow: hidden;
+  transition: transform .2s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product-art {
+  height: 190px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 54px;
+}
+
+.art1 { background: linear-gradient(135deg,#e9d8ff,#b8a4e9); }
+.art2 { background: linear-gradient(135deg,#ffe3d4,#e9a995); }
+.art3 { background: linear-gradient(135deg,#d9f0e7,#9acbbb); }
+.art4 { background: linear-gradient(135deg,#e4e5ff,#a8addc); }
+
+.product-info {
+  padding: 18px;
+}
+
+.product-info h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.product-info p {
+  color: #888;
+  font-size: 12px;
+}
+
+.product-info button {
+  margin-top: 15px;
+  padding: 9px 15px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.about {
+  background: #252238;
+  color: white;
+  text-align: center;
+}
+
+.about p {
+  color: #ccc;
+  line-height: 2;
+  max-width: 600px;
+  margin: auto;
+}
+
+footer {
+  background: white;
+  padding: 35px 7%;
+  text-align: center;
+  color: #888;
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  header { padding: 0 5%; }
+  nav { gap: 12px; }
+  nav a { font-size: 11px; }
+  .logo { font-size: 20px; }
+  .hero { padding: 80px 7%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CREOVA.</div>
+  <nav>
+    <a href="#categories">Categories</a>
+    <a href="#market">Marketplace</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <small>THE WORLD OF CREATIVITY</small>
+  <h1>Create anything.<br>Make it yours.</h1>
+  <p>
+    Discover, create and explore endless possibilities.
+    A creative world where every idea has a place.
+  </p>
+  <a href="#market" class="main-button">EXPLORE MARKETPLACE →</a>
+</div>
+
+<section id="categories">
+  <div class="section-label">EXPLORE</div>
+  <h2 class="section-title">Discover Categories</h2>
+
+  <div class="categories">
+    <div class="category"><span>🎨</span>Illustration</div>
+    <div class="category"><span>📱</span>Social Media</div>
+    <div class="category"><span>🖼️</span>Wallpapers</div>
+    <div class="category"><span>✏️</span>Typography</div>
+    <div class="category"><span>💼</span>Branding</div>
+    <div class="category"><span>📐</span>Templates</div>
+  </div>
+</section>
+
+<section id="market">
+  <div class="section-label">MARKETPLACE</div>
+  <h2 class="section-title">Featured Designs</h2>
+
+  <div class="products">
+
+    <article class="product">
+      <div class="product-art art1">✦</div>
+      <div class="product-info">
+        <h3>Dream Collection</h3>
+        <p>Illustration · Demo item</p>
+        <button onclick="showDemo()">View Design</button>
+      </div>
+    </article>
+
+    <article class="product">
+      <div class="product-art art2">◈</div>
+      <div class="product-info">
+        <h3>Modern Identity</h3>
+        <p>Branding · Demo item</p>
+        <button onclick="showDemo()">View Design</button>
+      </div>
+    </article>
+
+    <article class="product">
+      <div class="product-art art3">❋</div>
+      <div class="product-info">
+        <h3>Nature Forms</h3>
+        <p>Graphics · Demo item</p>
+        <button onclick="showDemo()">View Design</button>
+      </div>
+    </article>
+
+    <article class="product">
+      <div class="product-art art4">✧</div>
+      <div class="product-info">
+        <h3>Future Vision</h3>
+        <p>Digital Art · Demo item</p>
+        <button onclick="showDemo()">View Design</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-label">ABOUT CREOVA</div>
+  <h2 class="section-title">Your Ideas. Your World.</h2>
+  <p>
+    CREOVA is a creative platform for everyone.
+    Discover inspiration, share your creations
+    and bring your ideas to life.
+  </p>
+</section>
+
+<footer>
+  <div class="logo">CREOVA.</div>
+  <p style="margin-top:15px">
+    Create anything. Make it yours.
+  </p>
+  <p style="margin-top:12px">
+    © 2026 CREOVA. All rights reserved.
+  </p>
+</footer>
+
+<script>
+function showDemo() {
+  alert("Welcome to CREOVA! Product details will be available soon.");
+}
+</script>
+
+</body>
+</html>
